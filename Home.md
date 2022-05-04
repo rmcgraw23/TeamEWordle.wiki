@@ -12,3 +12,4 @@ We chose to use a vector to store the dictionary of words. We chose this mainly 
 # Screen Capture
 
 # Wow Factor
+Added a progress bar at the top of the screen that shows you how many guesses you have remaining until you lose
