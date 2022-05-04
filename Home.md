@@ -14,3 +14,8 @@ We chose to use a vector to store the dictionary of words. We chose this mainly 
 
 # Wow Factor
 Added a progress bar at the top of the screen that shows you how many guesses you have remaining until you lose
+
+# Bugs 
+When using a keyboard to type, the on screen keyboard will not change colors. 
+When backspacing if a key is entered that isnt on the on screen keyboard, I believe the program will crash.
+I am sure there are more bugs to be found.
