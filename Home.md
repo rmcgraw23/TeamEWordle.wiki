@@ -10,6 +10,7 @@ For conditional Compilation, go inside WordleGameWindow.cbp and change the #defi
 We chose to use a vector to store the dictionary of words. We chose this mainly because we have worked with vectors before and they have all of the functionality that we needed to use for the dictionary.
 
 # Screen Capture
+![gameplay](https://user-images.githubusercontent.com/93340660/166621346-eba52ba6-c77d-4f36-84a9-f34e0ca77ac9.png)
 
 # Wow Factor
 Added a progress bar at the top of the screen that shows you how many guesses you have remaining until you lose
